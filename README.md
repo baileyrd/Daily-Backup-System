@@ -49,6 +49,13 @@ exports** (JSON / NDJSON / CSV / Markdown / Obsidian vault / zip archive).
 
 ---
 
+## Capabilities
+
+- `incremental-backup`: Incremental daily backups from many sources into a local SQLite database
+- `connector-plugins`: Sources are plugins discovered through Python entry points
+- `revision-history`: Stores each item's verbatim payload and a revision history
+- `portable-export`: Exports to JSON, NDJSON, CSV, Markdown, Obsidian vault and zip
+
 ## Quick start
 
 ```bash
